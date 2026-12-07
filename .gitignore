@@ -1,0 +1,5 @@
+*.pth
+*.pt
+.DS_Store
+data/
+dataset/
